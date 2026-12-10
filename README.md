@@ -1,16 +1,24 @@
-# React + Vite
+# 📰 Berita Kini
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portal berita web modern berbasis **React** dan **Vite** untuk membaca berita terkini berdasarkan kategori dengan tampilan responsif.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** [https://berita-kini-portal.vercel.app](https://berita-kini-portal.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Fitur Utama
+- Berita utama (*headline*) dan daftar berita terpopuler
+- Filter & rekomendasi berita berdasarkan kategori
+- Halaman detail artikel lengkap dengan berita terkait dan kolom komentar
+- *Skeleton loading* dan tampilan responsif di berbagai ukuran layar
 
-## React Compiler
+## 🛠️ Tech Stack
+- React (Vite)
+- React Router DOM
+- CSS / Tailwind CSS
+- Vercel (Deployment)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Cara Menjalankan
+```bash
+git clone [https://github.com/RosmaIbrahim/Berita-kini.git](https://github.com/RosmaIbrahim/Berita-kini.git)
+cd Berita-kini
+npm install
+npm run dev

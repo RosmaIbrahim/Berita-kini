@@ -2,7 +2,6 @@
 
 Portal berita web modern berbasis **React** dan **Vite** untuk membaca berita terkini berdasarkan kategori dengan tampilan responsif.
 
-🔗 **Live Demo:** [https://berita-kini-portal.vercel.app](https://berita-kini-portal.vercel.app)
 
 ## ✨ Fitur Utama
 - Berita utama (*headline*) dan daftar berita terpopuler
